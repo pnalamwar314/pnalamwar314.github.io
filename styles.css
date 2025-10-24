@@ -1,0 +1,194 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #e0f7fa 0%, #b2ebf2 100%);
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    background-color: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* Header Section */
+.header-section {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    margin-bottom: 50px;
+    padding-bottom: 30px;
+    border-bottom: 3px solid #00bcd4;
+}
+
+.profile-image {
+    flex-shrink: 0;
+}
+
+.profile-image img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 4px solid #00bcd4;
+    box-shadow: 0 4px 15px rgba(0, 188, 212, 0.3);
+}
+
+.header-content {
+    flex: 1;
+    padding-top: 20px;
+}
+
+.header-content h1 {
+    font-size: 3em;
+    color: #00838f;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.description {
+    font-size: 1.2em;
+    color: #555;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* Navigation Links */
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+}
+
+.nav-link {
+    flex: 1;
+    min-width: 150px;
+    text-align: center;
+    padding: 18px 25px;
+    background: linear-gradient(135deg, #00bcd4 0%, #00838f 100%);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 188, 212, 0.3);
+}
+
+.nav-link:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 188, 212, 0.5);
+    background: linear-gradient(135deg, #00838f 0%, #006064 100%);
+}
+
+/* Goals Section */
+.goals-section {
+    padding: 40px 0;
+}
+
+.goals-section h2 {
+    font-size: 2.2em;
+    color: #00838f;
+    margin-bottom: 35px;
+    text-align: center;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #00bcd4;
+}
+
+.goal-item {
+    background-color: #e0f7fa;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    border-left: 5px solid #00bcd4;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.goal-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 15px rgba(0, 188, 212, 0.2);
+}
+
+.goal-item h3 {
+    font-size: 1.5em;
+    color: #00838f;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.goal-item p {
+    color: #555;
+    line-height: 1.7;
+    font-size: 1.05em;
+}
+
+.goal-item ul {
+    margin-left: 25px;
+    color: #555;
+}
+
+.goal-item ul li {
+    margin-bottom: 10px;
+    line-height: 1.7;
+    font-size: 1.05em;
+}
+
+/* Footer */
+footer {
+    margin-top: 50px;
+    padding-top: 25px;
+    border-top: 2px solid #00bcd4;
+    text-align: center;
+    color: #666;
+    font-size: 0.95em;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header-section {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .profile-image img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .header-content h1 {
+        font-size: 2.2em;
+    }
+
+    .description {
+        text-align: center;
+    }
+
+    .navigation {
+        flex-direction: column;
+    }
+
+    .nav-link {
+        width: 100%;
+    }
+
+    .container {
+        padding: 20px 15px;
+    }
+}
