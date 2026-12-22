@@ -38,6 +38,28 @@
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
 }
 
+.publication-item:has(.publication-image) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 220px;
+    align-items: center;
+    gap: 28px;
+}
+
+.publication-content {
+    min-width: 0;
+}
+
+.publication-image {
+    width: 220px;
+    height: 220px;
+    display: block;
+    object-fit: cover;
+    border: 1px solid rgba(179, 210, 244, 0.18);
+    border-radius: 8px;
+    box-shadow: 0 10px 24px rgba(2, 8, 18, 0.24);
+    opacity: 0.92;
+}
+
 .publication-item h3 {
     font-size: 1.4em;
     color: #00838f;
@@ -457,5 +479,15 @@ body::after {
 
     .navigation {
         margin-bottom: 36px;
+    }
+
+    .publication-item:has(.publication-image) {
+        grid-template-columns: minmax(0, 1fr) 140px;
+        gap: 16px;
+    }
+
+    .publication-image {
+        width: 140px;
+        height: 140px;
     }
 }
