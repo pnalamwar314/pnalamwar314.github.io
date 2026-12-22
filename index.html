@@ -6,8 +6,338 @@
     <meta name="description" content="Pranav Nalamwar - Physics graduate student and nuclear astrophysics researcher">
     <title>Pranav Nalamwar</title>
     <link rel="stylesheet" href="styles.css">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            min-height: 100vh;
+            overflow-x: hidden;
+            color: #edf4ff;
+            background:
+                radial-gradient(circle at 78% 18%, rgba(71, 120, 180, 0.25), transparent 18rem),
+                radial-gradient(circle at 15% 65%, rgba(38, 93, 155, 0.16), transparent 24rem),
+                linear-gradient(145deg, #071425 0%, #0a1b32 58%, #06111f 100%);
+            font-family: Inter, "Segoe UI", Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        body::before,
+        body::after {
+            content: "";
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+        }
+
+        body::before {
+            opacity: 0.22;
+            background-image:
+                radial-gradient(circle, #ffffff 0 1px, transparent 1.5px),
+                radial-gradient(circle, #8fc7ff 0 1px, transparent 1.5px);
+            background-position: 0 0, 38px 64px;
+            background-size: 110px 110px, 170px 170px;
+        }
+
+        body::after {
+            background: linear-gradient(90deg, rgba(3, 10, 20, 0.72), transparent 35%, transparent 65%, rgba(3, 10, 20, 0.55));
+        }
+
+        .starfield {
+            position: fixed;
+            z-index: 0;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+
+        .navigation,
+        .site-shell {
+            position: relative;
+            z-index: 1;
+        }
+
+        .navigation {
+            width: min(940px, calc(100% - 40px));
+            min-height: 58px;
+            margin: 24px auto 0;
+            padding: 8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 4px;
+            border: 1px solid rgba(181, 210, 246, 0.12);
+            border-radius: 12px;
+            background: rgba(5, 18, 34, 0.72);
+            backdrop-filter: blur(18px);
+        }
+
+        .navigation a {
+            padding: 10px 13px;
+            color: #b9c9dc;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 0.88rem;
+            font-weight: 650;
+            transition: 180ms ease;
+        }
+
+        .navigation a:hover,
+        .navigation a.active {
+            color: #ffffff;
+            background: rgba(93, 151, 211, 0.16);
+        }
+
+        .navigation a.active {
+            box-shadow: inset 0 0 0 1px rgba(153, 195, 239, 0.16);
+        }
+
+        .site-shell {
+            width: min(1120px, calc(100% - 48px));
+            margin: 0 auto;
+        }
+
+        .hero {
+            min-height: 620px;
+            display: grid;
+            grid-template-columns: minmax(0, 1.15fr) 360px;
+            align-items: center;
+            gap: 80px;
+            padding: 48px 20px 56px;
+        }
+
+        .hero-content {
+            max-width: 680px;
+        }
+
+        .eyebrow {
+            color: #75a9d6;
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            max-width: 650px;
+            margin-top: 10px;
+            color: #f7fbff;
+            font-size: clamp(2.8rem, 5.5vw, 5rem);
+            line-height: 0.98;
+            letter-spacing: -0.045em;
+        }
+
+        .identity-details {
+            margin-top: 28px;
+            padding-left: 18px;
+            border-left: 2px solid #507fae;
+            color: #d2dfed;
+        }
+
+        .identity-details p,
+        .identity-details a {
+            display: block;
+            font-size: 1.02rem;
+        }
+
+        .identity-details a {
+            display: inline;
+            color: #8fc4ef;
+            text-decoration: none;
+        }
+
+        .identity-details a:hover {
+            color: #cce8ff;
+        }
+
+        .profile-links {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 14px;
+        }
+
+        .profile-link {
+            width: 30px;
+            height: 30px;
+            display: inline-grid;
+            place-items: center;
+            color: #dcecff;
+            transition: 180ms ease;
+        }
+
+        .profile-link svg {
+            width: 30px;
+            height: 30px;
+            fill: currentColor;
+        }
+
+        .profile-link:hover,
+        .profile-link:focus-visible {
+            color: #ffffff;
+            transform: translateY(-2px);
+            outline: none;
+        }
+
+        .hero-summary {
+            max-width: 610px;
+            margin-top: 28px;
+            color: #b9c8da;
+            font-size: 1.08rem;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 12px;
+            margin-top: 32px;
+        }
+
+        .button {
+            min-width: 132px;
+            padding: 12px 18px;
+            border-radius: 8px;
+            text-align: center;
+            text-decoration: none;
+            font-size: 0.92rem;
+            font-weight: 750;
+        }
+
+        .button-primary {
+            color: #071425;
+            background: #dcecff;
+        }
+
+        .button-secondary {
+            color: #eaf4ff;
+            border: 1px solid rgba(170, 205, 242, 0.24);
+            background: rgba(14, 40, 68, 0.55);
+        }
+
+        .profile-frame {
+            position: relative;
+            height: 460px;
+            overflow: hidden;
+            border: 1px solid rgba(179, 210, 244, 0.18);
+            border-radius: 180px 180px 18px 18px;
+            background: #0d2540;
+            box-shadow: 0 28px 70px rgba(0, 0, 0, 0.38);
+        }
+
+        .profile-frame img {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+            object-position: 50% 34%;
+        }
+
+        .profile-glow {
+            position: absolute;
+            z-index: 2;
+            inset: auto -20% -35% -20%;
+            height: 55%;
+            background: linear-gradient(transparent, rgba(4, 15, 28, 0.85));
+        }
+
+        .about-section {
+            padding: 62px 20px 80px;
+            border-top: 1px solid rgba(177, 207, 238, 0.12);
+        }
+
+        .section-heading h2 {
+            margin-top: 8px;
+            font-size: clamp(2rem, 4vw, 3.2rem);
+            line-height: 1.1;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 36px;
+            margin-top: 34px;
+            color: #b9c8da;
+        }
+
+        footer {
+            padding: 24px 20px 36px;
+            border-top: 1px solid rgba(177, 207, 238, 0.12);
+            color: #7f96ad;
+            text-align: center;
+            font-size: 0.86rem;
+        }
+
+        @media (max-width: 900px) {
+            .navigation {
+                overflow-x: auto;
+                justify-content: flex-start;
+            }
+
+            .navigation a {
+                white-space: nowrap;
+            }
+
+            .hero {
+                grid-template-columns: 1fr 280px;
+                gap: 36px;
+            }
+
+            .profile-frame {
+                height: 390px;
+            }
+        }
+
+        @media (max-width: 700px) {
+            .navigation {
+                width: calc(100% - 24px);
+                margin-top: 12px;
+            }
+
+            .site-shell {
+                width: calc(100% - 24px);
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+                gap: 38px;
+                padding: 46px 12px;
+            }
+
+            .hero h1 {
+                font-size: clamp(2.7rem, 14vw, 4rem);
+            }
+
+            .profile-frame {
+                width: min(320px, 88%);
+                height: 410px;
+                margin: 0 auto;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+        }
+    </style>
 </head>
 <body>
+    <canvas class="starfield" aria-hidden="true"></canvas>
+
     <nav class="navigation" aria-label="Primary navigation">
         <a href="interests.html">Active Work</a>
         <a href="publications.html">Publications</a>
@@ -24,15 +354,38 @@
                 <h1>Pranav Gajendrakumar Nalamwar</h1>
 
                 <div class="identity-details">
-                    <p>University of Notre Dame</p>
-                    <p>Notre Dame, Indiana</p>
-                    <a href="mailto:pnalamwa@nd.edu">pnalamwa@nd.edu</a>
+                    <p>University of Notre Dame, Indiana</p>
+                    <p>Work Email: <a href="mailto:pnalamwa@nd.edu">pnalamwa@nd.edu</a></p>
+                    <p>Personal Email: <a href="mailto:pranavnalamwar@gmail.com">pranavnalamwar@gmail.com</a></p>
+                    <div class="profile-links" aria-label="Professional profiles">
+                        <a class="profile-link" href="https://www.linkedin.com/in/pranav-nalamwar/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" title="LinkedIn">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <rect width="24" height="24" rx="3" fill="#0A66C2"/>
+                                <path d="M5.3 9.5h3v9.1h-3zm1.5-4.6a1.74 1.74 0 1 0 0 3.48A1.74 1.74 0 0 0 6.8 4.9ZM10 9.5h2.88v1.24h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.6v4.82h-3v-4.27c0-1.02-.02-2.33-1.42-2.33-1.42 0-1.64 1.11-1.64 2.25v4.35H10z" fill="#FFFFFF"/>
+                            </svg>
+                        </a>
+                        <a class="profile-link" href="https://scholar.google.com/citations?user=8UJnYokAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar profile" title="Google Scholar">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 3 1 10l11 7 9-5.73V18h2V10L12 3Z" fill="#4285F4"/>
+                                <path d="M5 13.5v4.2c2.1 2.1 11.9 2.1 14 0v-4.2l-7 4.43-7-4.43Z" fill="#4285F4"/>
+                                <circle cx="12" cy="10" r="2.8" fill="#34A853"/>
+                                <circle cx="12" cy="10" r="1.25" fill="#FBBC04"/>
+                                <path d="M12 7.2a2.8 2.8 0 0 1 2.42 4.22A3.1 3.1 0 0 1 12 12.8V7.2Z" fill="#EA4335"/>
+                            </svg>
+                        </a>
+                        <a class="profile-link" href="https://orcid.org/0009-0000-0107-0244" target="_blank" rel="noopener noreferrer" aria-label="ORCID profile" title="ORCID">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="12" r="11" fill="#A6CE39"/>
+                                <circle cx="7.5" cy="6.5" r="1.2" fill="#FFFFFF"/>
+                                <path d="M6.3 8.7h2.4v8.6H6.3zM10.2 8.7h3.7c3.1 0 5 1.7 5 4.3 0 2.7-1.9 4.3-5.1 4.3h-3.6zm2.4 1.9v4.8h1.2c1.8 0 2.7-.8 2.7-2.4 0-1.5-.9-2.4-2.7-2.4z" fill="#FFFFFF"/>
+                            </svg>
+                        </a>
+                    </div>
                 </div>
 
                 <p class="hero-summary">
                     Nuclear astrophysicist studying how the universe creates elements
-                    through stellar spectroscopy, neutron-star mergers, and nucleosynthesis
-                    simulations.
+                    through stellar spectroscopy and nucleosynthesis simulations.
                 </p>
 
                 <div class="hero-actions">
@@ -43,7 +396,7 @@
 
             <div class="profile-frame">
                 <div class="profile-glow"></div>
-                <img src="profile.jpg" alt="Pranav Nalamwar">
+                <img src="Images/profile.jpg" alt="Pranav Nalamwar">
             </div>
         </section>
 
@@ -57,8 +410,14 @@
                 <p>
                     I am currently a PhD student at the University of Notre Dame
                     specializing in observational and theoretical nuclear astrophysics.
-                    I study how stars and neutron-star mergers produce heavy elements
-                    using telescopes, spectroscopy, and high-performance computing.
+                    I study how the heaviest elements, such as gold and uranium, end up on Earth
+                    and within stars. Neutron-star mergers and other exotic astrophysical events
+                    produce heavy elements, and I probe these details using a variety of tools,
+                    including spectroscopy, nuclear data studies, and high-performance computing.
+                    My simulation work has probed how hydrodynamical heating (shocks) and nuclear
+                    heating can impact nucleosynthesis. I confirm these nucleosynthesis results
+                    by studying specific populations of globular cluster stars for their abundance patterns.
+                    Galactic archaeology, if you will!
                 </p>
                 <p>
                     I approach physics with an engineer's mindset, working across
@@ -70,8 +429,70 @@
         </section>
 
         <footer>
-            <p>&copy; 2026 Pranav Nalamwar</p>
+            <p>&copy; 2026 Pranav Nalamwar. Website development assisted by Copilot AI</p>
         </footer>
     </main>
+
+    <script>
+        (() => {
+            const canvas = document.querySelector(".starfield");
+            const context = canvas.getContext("2d");
+            const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+            let stars = [];
+            let animationFrame;
+
+            function resizeCanvas() {
+                const scale = window.devicePixelRatio || 1;
+                canvas.width = window.innerWidth * scale;
+                canvas.height = window.innerHeight * scale;
+                canvas.style.width = window.innerWidth + "px";
+                canvas.style.height = window.innerHeight + "px";
+                context.setTransform(scale, 0, 0, scale, 0, 0);
+
+                const starCount = Math.min(95, Math.max(45, Math.floor(window.innerWidth / 18)));
+                stars = Array.from({ length: starCount }, () => ({
+                    x: Math.random() * window.innerWidth,
+                    y: Math.random() * window.innerHeight,
+                    radius: Math.random() * 1.25 + 0.25,
+                    speedX: (Math.random() - 0.5) * 0.18,
+                    speedY: (Math.random() - 0.5) * 0.18,
+                    opacity: Math.random() * 0.55 + 0.25
+                }));
+            }
+
+            function drawStars() {
+                context.clearRect(0, 0, window.innerWidth, window.innerHeight);
+
+                for (const star of stars) {
+                    context.beginPath();
+                    context.arc(star.x, star.y, star.radius, 0, Math.PI * 2);
+                    context.fillStyle = `rgba(245, 250, 255, ${star.opacity})`;
+                    context.fill();
+
+                    if (!reduceMotion) {
+                        star.x += star.speedX;
+                        star.y += star.speedY;
+
+                        if (star.x < -2) star.x = window.innerWidth + 2;
+                        if (star.x > window.innerWidth + 2) star.x = -2;
+                        if (star.y < -2) star.y = window.innerHeight + 2;
+                        if (star.y > window.innerHeight + 2) star.y = -2;
+                    }
+                }
+
+                if (!reduceMotion) {
+                    animationFrame = requestAnimationFrame(drawStars);
+                }
+            }
+
+            resizeCanvas();
+            drawStars();
+            window.addEventListener("resize", () => {
+                cancelAnimationFrame(animationFrame);
+                resizeCanvas();
+                drawStars();
+            });
+        })();
+    </script>
 </body>
 </html>
