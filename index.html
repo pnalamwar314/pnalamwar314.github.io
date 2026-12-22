@@ -3,66 +3,75 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pranav Nalamwar - Professional Portfolio</title>
+    <meta name="description" content="Pranav Nalamwar - Physics graduate student and nuclear astrophysics researcher">
+    <title>Pranav Nalamwar</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="container">
-        <!-- Header Section -->
-        <header class="header-section">
-            <div class="profile-image">
-                <img src="profile.jpg" alt="Pranav Nalamwar">
-            </div>
-            <div class="header-content">
-                <h1>Pranav Nalamwar</h1>
-                <p class="description">
-                    [Insert your professional description here - e.g., researcher, academic, professional background, current position, areas of expertise]
+    <nav class="navigation" aria-label="Primary navigation">
+        <a href="interests.html">Active Work</a>
+        <a href="publications.html">Publications</a>
+        <a href="index.html" class="active" aria-current="page">About Me</a>
+        <a href="talks.html">Talks</a>
+        <a href="cv.html">CV / Resume</a>
+        <a href="random.html">Random</a>
+    </nav>
+
+    <main class="site-shell">
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">Graduate Research Student</p>
+                <h1>Pranav Gajendrakumar Nalamwar</h1>
+
+                <div class="identity-details">
+                    <p>University of Notre Dame</p>
+                    <p>Notre Dame, Indiana</p>
+                    <a href="mailto:pnalamwa@nd.edu">pnalamwa@nd.edu</a>
+                </div>
+
+                <p class="hero-summary">
+                    Nuclear astrophysicist studying how the universe creates elements
+                    through stellar spectroscopy, neutron-star mergers, and nucleosynthesis
+                    simulations.
                 </p>
-            </div>
-        </header>
 
-        <!-- Navigation Links -->
-        <nav class="navigation">
-            <a href="publications.html" class="nav-link">Publications</a>
-            <a href="talks.html" class="nav-link">Talks</a>
-            <a href="schools-workshops.html" class="nav-link">Schools/Workshops</a>
-            <a href="interests.html" class="nav-link">Interests</a>
-            <a href="cv.html" class="nav-link">CV</a>
-        </nav>
-
-        <!-- Goals Section -->
-        <section class="goals-section">
-            <h2>Goals / Passions / Important Organizations to Support</h2>
-            
-            <div class="goal-item">
-                <h3>Research Goals</h3>
-                <p>[Describe your research aspirations and objectives]</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="publications.html">View Research</a>
+                    <a class="button button-secondary" href="cv.html">View CV</a>
+                </div>
             </div>
 
-            <div class="goal-item">
-                <h3>Professional Passions</h3>
-                <p>[Share what drives you professionally and intellectually]</p>
-            </div>
-
-            <div class="goal-item">
-                <h3>Community Impact</h3>
-                <p>[Describe how you want to contribute to your field or community]</p>
-            </div>
-
-            <div class="goal-item">
-                <h3>Organizations to Support</h3>
-                <ul>
-                    <li>[Organization 1 - with brief description]</li>
-                    <li>[Organization 2 - with brief description]</li>
-                    <li>[Organization 3 - with brief description]</li>
-                </ul>
+            <div class="profile-frame">
+                <div class="profile-glow"></div>
+                <img src="profile.jpg" alt="Pranav Nalamwar">
             </div>
         </section>
 
-        <!-- Footer -->
+        <section class="about-section">
+            <div class="section-heading">
+                <p class="eyebrow">About</p>
+                <h2>Where science meets engineering</h2>
+            </div>
+
+            <div class="about-grid">
+                <p>
+                    I am currently a PhD student at the University of Notre Dame
+                    specializing in observational and theoretical nuclear astrophysics.
+                    I study how stars and neutron-star mergers produce heavy elements
+                    using telescopes, spectroscopy, and high-performance computing.
+                </p>
+                <p>
+                    I approach physics with an engineer's mindset, working across
+                    software, hardware, and public policy. My interests include nuclear
+                    physics, astrophysics, nuclear non-proliferation, scientific
+                    communication, and humanity's exploration of space.
+                </p>
+            </div>
+        </section>
+
         <footer>
-            <p>&copy; 2025 Pranav Nalamwar. All rights reserved.</p>
+            <p>&copy; 2026 Pranav Nalamwar</p>
         </footer>
-    </div>
+    </main>
 </body>
 </html>
