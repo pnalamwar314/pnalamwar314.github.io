@@ -85,32 +85,76 @@
 }
 
 /* Talks */
+.talk-list {
+    border-top: 0;
+}
+
+.talk-header {
+    display: grid;
+    grid-template-columns: 110px 260px minmax(0, 1fr);
+    gap: 24px;
+    padding: 0 0 12px;
+    border-bottom: 1px solid rgba(177, 207, 238, 0.12);
+    color: #75a9d6;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
 .talk-item {
-    background-color: #e0f7fa;
-    padding: 25px;
-    margin-bottom: 25px;
-    border-radius: 8px;
-    border-left: 5px solid #00bcd4;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    display: grid;
+    grid-template-columns: 110px 260px minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+    padding: 22px 0;
+    border: 0;
+    border-bottom: 1px solid rgba(177, 207, 238, 0.12);
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
 }
 
 .talk-item h3 {
-    font-size: 1.4em;
-    color: #00838f;
-    margin-bottom: 10px;
+    font-size: 1.18em;
+    line-height: 1.35;
+    color: #edf4ff;
+    margin-bottom: 6px;
 }
 
 .talk-item .venue,
-.talk-item .date {
-    color: #00838f;
-    font-weight: 600;
-    margin-bottom: 8px;
+.talk-item time,
+.talk-item .talk-location,
+.talk-item .talk-kind {
+    color: #75a9d6;
 }
 
-.talk-item .description {
-    color: #555;
-    line-height: 1.6;
-    margin-bottom: 15px;
+.talk-item time {
+    font-size: 0.92rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+}
+
+.talk-item .talk-location {
+    line-height: 1.5;
+    color: #b9c8da;
+}
+
+.talk-item .talk-authors {
+    color: #b9c8da;
+    font-size: 0.92rem;
+    margin-bottom: 4px;
+}
+
+.talk-item .talk-kind {
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.talk-item:last-child {
+    border-bottom: 0;
 }
 
 /* Events (Schools/Workshops) */
@@ -397,7 +441,6 @@ body::after {
 }
 
 .publication-item,
-.talk-item,
 .event-item,
 .interest-category,
 .cv-item,
@@ -410,7 +453,6 @@ body::after {
 }
 
 .publication-item h3,
-.talk-item h3,
 .event-item h3,
 .interest-category h3,
 .cv-section h3,
@@ -469,6 +511,16 @@ body::after {
     .navigation .nav-link {
         white-space: nowrap;
     }
+
+    .talk-item {
+        grid-template-columns: 90px 220px minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .talk-header {
+        grid-template-columns: 90px 220px minmax(0, 1fr);
+        gap: 18px;
+    }
 }
 
 @media (max-width: 700px) {
@@ -479,6 +531,29 @@ body::after {
 
     .navigation {
         margin-bottom: 36px;
+    }
+
+    .talk-item {
+        grid-template-columns: 82px minmax(0, 1fr);
+        gap: 14px;
+    }
+
+    .talk-header {
+        grid-template-columns: 82px minmax(0, 1fr);
+        gap: 14px;
+    }
+
+    .talk-header span:nth-child(2),
+    .talk-header span:nth-child(3) {
+        display: none;
+    }
+
+    .talk-location {
+        grid-column: 2;
+    }
+
+    .talk-details {
+        grid-column: 2;
     }
 
     .publication-item:has(.publication-image) {
