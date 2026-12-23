@@ -244,6 +244,12 @@
     margin-bottom: 10px;
 }
 
+.cv-item .location {
+    color: #75a9d6;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
 .cv-item p {
     color: #555;
     line-height: 1.6;
@@ -264,6 +270,32 @@
     margin-top: 40px;
     padding-top: 30px;
     border-top: 2px solid #00bcd4;
+}
+
+.cv-download {
+    width: 100%;
+    margin: 0 0 36px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid rgba(177, 207, 238, 0.12);
+    text-align: left;
+}
+
+.cv-title-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    width: 100%;
+    border-bottom: 0;
+}
+
+.cv-title-row .page-title {
+    margin-bottom: 18px;
+    border-bottom: 0;
+}
+
+.cv-title-row .cv-download {
+    margin: 0 0 18px;
 }
 
 .download-button {
@@ -531,6 +563,17 @@ body::after {
 
     .navigation {
         margin-bottom: 36px;
+    }
+
+    .cv-title-row {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .cv-title-row .page-title,
+    .cv-title-row .cv-download {
+        margin-bottom: 24px;
     }
 
     .talk-item {
