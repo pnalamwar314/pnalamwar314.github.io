@@ -20,8 +20,8 @@
             x: Math.random() * window.innerWidth,
             y: Math.random() * window.innerHeight,
             radius: Math.random() * 1.25 + 0.25,
-            speedX: (Math.random() - 0.5) * 0.18,
-            speedY: (Math.random() - 0.5) * 0.18,
+            speedX: (Math.random() - 0.5) * 0.207,
+            speedY: (Math.random() - 0.5) * 0.207,
             opacity: Math.random() * 0.55 + 0.25
         }));
     }

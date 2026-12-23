@@ -50,6 +50,25 @@
             background: linear-gradient(90deg, rgba(3, 10, 20, 0.72), transparent 35%, transparent 65%, rgba(3, 10, 20, 0.55));
         }
 
+        .merger-background {
+            position: fixed;
+            z-index: 0;
+            right: -2%;
+            top: 8%;
+            width: min(38vw, 520px);
+            height: 84vh;
+            pointer-events: none;
+            background:
+                linear-gradient(90deg, rgba(7, 20, 37, 0.58), rgba(7, 20, 37, 0.05)),
+                url("Images/Neutron_Star_Merger_Still_2_new-1754975690.jpg") center / cover no-repeat;
+            border-radius: 220px 0 0 220px;
+            opacity: 0.16;
+            filter: saturate(0.72) contrast(1.05);
+            mask-image: linear-gradient(to bottom, transparent 0%, black 12%, black 88%, transparent 100%);
+            -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 12%, black 88%, transparent 100%);
+            will-change: transform;
+        }
+
         .starfield {
             position: fixed;
             z-index: 0;
@@ -238,7 +257,7 @@
             height: 100%;
             display: block;
             object-fit: cover;
-            object-position: 50% 34%;
+            object-position: 50% 28%;
         }
 
         .profile-glow {
@@ -336,10 +355,11 @@
     </style>
 </head>
 <body>
+    <div class="merger-background" aria-hidden="true"></div>
     <canvas class="starfield" aria-hidden="true"></canvas>
 
     <nav class="navigation" aria-label="Primary navigation">
-        <a href="interests.html">Active Work</a>
+        <a href="interests.html">Interests</a>
         <a href="publications.html">Publications</a>
         <a href="index.html" class="active" aria-current="page">About Me</a>
         <a href="talks.html">Talks</a>
