@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <rect width="640" height="400" fill="#071425"/>
+  <g fill="none" stroke="#65A3D3" stroke-width="2" opacity=".7">
+    <path d="M55 320 C180 80 300 340 585 70"/>
+    <path d="M55 290 C190 130 310 300 585 110" opacity=".55"/>
+  </g>
+  <g fill="#F6FBFF">
+    <circle cx="120" cy="225" r="5"/><circle cx="220" cy="178" r="4"/><circle cx="330" cy="258" r="6"/><circle cx="455" cy="132" r="4"/>
+  </g>
+  <text x="32" y="46" fill="#EDF4FF" font-family="Segoe UI,Arial" font-size="24">B100 TRACER EXPLORER</text>
+</svg>

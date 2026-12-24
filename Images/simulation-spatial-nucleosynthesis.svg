@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <rect width="640" height="400" fill="#06111F"/>
+  <g transform="translate(320 210)">
+    <circle r="126" fill="none" stroke="#2F668F" stroke-width="28" opacity=".55"/>
+    <circle r="72" fill="none" stroke="#86B9E1" stroke-width="3"/>
+    <circle r="18" fill="#DCEFFF"/>
+  </g>
+  <g fill="#F5FAFF">
+    <circle cx="510" cy="95" r="3"/><circle cx="145" cy="100" r="4"/><circle cx="520" cy="300" r="3"/>
+  </g>
+  <text x="32" y="46" fill="#EDF4FF" font-family="Segoe UI,Arial" font-size="24">SPATIAL NUCLEOSYNTHESIS</text>
+</svg>

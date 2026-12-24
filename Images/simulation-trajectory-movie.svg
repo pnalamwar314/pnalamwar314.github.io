@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <rect width="640" height="400" fill="#08182A"/>
+  <g fill="none" stroke="#75A9D6" stroke-width="2" opacity=".45">
+    <path d="M55 330V70M55 330H585M125 330V70M195 330V70M265 330V70M335 330V70M405 330V70M475 330V70M545 330V70"/>
+  </g>
+  <path d="M55 300 C130 285 150 210 215 230 C280 250 300 140 355 180 C410 220 470 90 585 115" fill="none" stroke="#EDF4FF" stroke-width="5"/>
+  <text x="32" y="46" fill="#EDF4FF" font-family="Segoe UI,Arial" font-size="24">ALL-TRAJECTORY ABUNDANCES</text>
+</svg>

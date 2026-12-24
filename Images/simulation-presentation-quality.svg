@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <rect width="640" height="400" fill="#071425"/>
+  <g fill="none" stroke="#507FAE" opacity=".45">
+    <path d="M70 60H570M70 140H570M70 220H570M70 300H570"/>
+  </g>
+  <g fill="none" stroke-width="4">
+    <path d="M70 300 C125 250 170 285 220 180 C270 75 320 210 370 150 C420 90 470 220 570 105" stroke="#A8CFF2"/>
+    <path d="M70 320 C130 290 180 250 230 210 C290 160 330 240 390 190 C455 135 500 210 570 155" stroke="#75A9D6"/>
+  </g>
+  <text x="32" y="46" fill="#EDF4FF" font-family="Segoe UI,Arial" font-size="24">RARE-EARTH PRODUCTION</text>
+</svg>

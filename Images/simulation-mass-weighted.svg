@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <rect width="640" height="400" fill="#09182B"/>
+  <g fill="none" stroke="#507FAE" opacity=".5">
+    <path d="M70 60H570M70 140H570M70 220H570M70 300H570"/>
+  </g>
+  <path d="M70 330 C110 300 125 140 180 220 C220 280 250 90 310 170 C360 240 390 120 440 190 C490 260 520 110 570 80" fill="none" stroke="#A8CFF2" stroke-width="5"/>
+  <text x="32" y="46" fill="#EDF4FF" font-family="Segoe UI,Arial" font-size="24">MASS-WEIGHTED ABUNDANCE</text>
+</svg>

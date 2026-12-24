@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <rect width="640" height="400" fill="#071425"/>
+  <g fill="none" stroke-width="4">
+    <path d="M55 315 C130 270 155 95 230 210 C305 325 355 130 430 205 C490 265 530 170 585 110" stroke="#A8CFF2"/>
+    <path d="M55 290 C150 220 185 140 250 245 C320 340 365 170 445 230 C500 270 545 205 585 155" stroke="#6F91C5"/>
+  </g>
+  <text x="32" y="46" fill="#EDF4FF" font-family="Segoe UI,Arial" font-size="24">HEATING AND BETA DECAY</text>
+</svg>

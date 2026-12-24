@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulation - Pranav Nalamwar</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="subpage-styles.css">
+    <style>
+        body {
+            width: 100%;
+            min-height: 100vh;
+            overflow: hidden;
+        }
+
+        .simulation-fullscreen {
+            position: relative;
+            z-index: 1;
+            width: 100vw;
+            height: 100vh;
+            margin: 0;
+            padding: 0;
+        }
+
+        .simulation-viewer {
+            width: 100%;
+            height: 100vh;
+            border: 0;
+            border-radius: 0;
+            background: #06111f;
+            box-shadow: none;
+        }
+
+        .simulation-viewer iframe,
+        .simulation-viewer video {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            border-radius: 0;
+        }
+
+        .simulation-viewer video {
+            display: block;
+            object-fit: contain;
+        }
+
+    </style>
+</head>
+<body>
+    <main class="simulation-fullscreen">
+        <div class="simulation-viewer" id="simulation-viewer"></div>
+    </main>
+
+    <script>
+        const simulations = {
+            "tracer-explorer": {
+                title: "Tracer Explorer",
+                file: "simulations/tracer_explorer_b100_FRDM2012.html",
+                type: "html"
+            },
+            "presentation-quality-rare-earth": {
+                title: "Rare-Earth Production",
+                file: "simulations/presentation_quality_allmodels_tau=.05_rare-earth.html",
+                type: "html"
+            },
+            "spatial-nucleosynthesis": {
+                title: "Spatial Nucleosynthesis",
+                file: "simulations/combined_spatial_nucleo_b100_shock_tracer_205.html",
+                type: "html"
+            },
+            "trajectory-movie": {
+                title: "All-Trajectory Abundance Movie",
+                file: "simulations/all_traj_abuns_full_allversions_frdm2012_movie (1).mp4",
+                type: "video"
+            },
+            "heating-movie": {
+                title: "r-process movie",
+                file: "simulations/moviefrdm2012_basebetas_tau=.05_s0=43_ye=.085.mp4",
+                type: "video"
+            }
+        };
+
+        const item = new URLSearchParams(window.location.search).get("item");
+        const simulation = simulations[item];
+        const viewer = document.getElementById("simulation-viewer");
+
+        if (!simulation) {
+            viewer.textContent = "This simulation could not be found.";
+        } else {
+            if (simulation.type === "html") {
+                const iframe = document.createElement("iframe");
+                iframe.src = simulation.file;
+                iframe.title = simulation.title;
+                iframe.loading = "eager";
+                viewer.appendChild(iframe);
+            } else {
+                const video = document.createElement("video");
+                video.src = simulation.file;
+                video.controls = true;
+                video.autoplay = false;
+                video.playsInline = true;
+                viewer.appendChild(video);
+            }
+        }
+    </script>
+</body>
+</html>

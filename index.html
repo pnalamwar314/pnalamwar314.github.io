@@ -85,22 +85,30 @@
         }
 
         .navigation {
-            width: min(940px, calc(100% - 40px));
-            min-height: 58px;
+            width: min(700px, calc(100% - 40px));
+            min-height: 50px;
             margin: 24px auto 0;
-            padding: 8px;
+            padding: 6px;
             display: flex;
-            justify-content: center;
+            justify-content: space-between;
             align-items: center;
-            gap: 4px;
+            gap: 8px;
             border: 1px solid rgba(181, 210, 246, 0.12);
             border-radius: 12px;
             background: rgba(5, 18, 34, 0.72);
             backdrop-filter: blur(18px);
+            gap: 4px;
+        }
+
+        .navigation-right {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 4px;
         }
 
         .navigation a {
-            padding: 10px 13px;
+            padding: 8px 10px;
             color: #b9c9dc;
             border-radius: 8px;
             text-decoration: none;
@@ -117,6 +125,19 @@
 
         .navigation a.active {
             box-shadow: inset 0 0 0 1px rgba(153, 195, 239, 0.16);
+        }
+
+        .nav-about {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .nav-rocket {
+            width: 1em;
+            height: 1em;
+            flex-shrink: 0;
+            fill: currentColor;
         }
 
         .site-shell {
@@ -359,12 +380,24 @@
     <canvas class="starfield" aria-hidden="true"></canvas>
 
     <nav class="navigation" aria-label="Primary navigation">
-        <a href="interests.html">Interests</a>
-        <a href="publications.html">Publications</a>
-        <a href="index.html" class="active" aria-current="page">About Me</a>
-        <a href="talks.html">Talks</a>
-        <a href="cv.html">CV / Resume</a>
-        <a href="random.html">Random</a>
+        <a href="index.html" class="active nav-about" aria-current="page">
+            <svg class="nav-rocket" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M14.8 3.2c2.7-1.2 5-1.1 5.9-.2.9.9 1 3.2-.2 5.9-1.2 2.6-3.6 5.2-6.7 7.3l-3.1-3.1c2.1-3.1 4.7-5.5 7.3-6.7-.8-.8-2.1-1.1-3.2-.6l-2-2.6Zm-5.2 10.2 1 3.1-3 3c-.4.4-1 .2-1.1-.3l-.5-2.5-2.5-.5c-.5-.1-.7-.7-.3-1.1l3-3 3.4 1.3Zm6.7-7.3 1.9 1.9c-.8 1-1.8 2-2.9 3l-2-2c1-.9 2-1.9 3-2.9ZM6.1 17.8c-1.7.3-3.2 1.4-4.1 3 .1.1.3.2.5.2 1.6-.9 2.7-2.4 3-4.1l.6.9Z"/>
+                <circle cx="16.3" cy="7.7" r="1.5"/>
+            </svg>
+            <span>About Me</span>
+            <svg class="nav-rocket" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M14.8 3.2c2.7-1.2 5-1.1 5.9-.2.9.9 1 3.2-.2 5.9-1.2 2.6-3.6 5.2-6.7 7.3l-3.1-3.1c2.1-3.1 4.7-5.5 7.3-6.7-.8-.8-2.1-1.1-3.2-.6l-2-2.6Zm-5.2 10.2 1 3.1-3 3c-.4.4-1 .2-1.1-.3l-.5-2.5-2.5-.5c-.5-.1-.7-.7-.3-1.1l3-3 3.4 1.3Zm6.7-7.3 1.9 1.9c-.8 1-1.8 2-2.9 3l-2-2c1-.9 2-1.9 3-2.9ZM6.1 17.8c-1.7.3-3.2 1.4-4.1 3 .1.1.3.2.5.2 1.6-.9 2.7-2.4 3-4.1l.6.9Z"/>
+                <circle cx="16.3" cy="7.7" r="1.5"/>
+            </svg>
+        </a>
+        <div class="navigation-right">
+            <a href="interests.html">Interests</a>
+            <a href="publications.html">Publications</a>
+            <a href="talks.html">Talks</a>
+            <a href="cv.html">CV</a>
+            <a href="simulations.html">Simulations and Products</a>
+        </div>
     </nav>
 
     <main class="site-shell">
