@@ -384,6 +384,12 @@
     gap: 24px;
 }
 
+.simulation-card:nth-child(5) {
+    grid-column: 1 / -1;
+    width: calc((100% - 24px) / 2);
+    justify-self: center;
+}
+
 .simulation-card {
     padding: 14px;
     border: 1px solid rgba(179, 210, 244, 0.14);
@@ -427,6 +433,11 @@
 @media (max-width: 700px) {
     .simulation-grid {
         grid-template-columns: 1fr;
+    }
+
+    .simulation-card:nth-child(5) {
+        grid-column: auto;
+        width: 100%;
     }
 }
 
