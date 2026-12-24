@@ -85,11 +85,11 @@
         }
 
         .navigation {
-            position: fixed;
+            position: relative;
             z-index: 20;
-            top: 24px;
-            left: 50%;
-            transform: translateX(-50%);
+            top: 0;
+            left: auto;
+            transform: none;
             width: min(700px, calc(100% - 40px));
             min-height: 50px;
             margin: 24px auto 0;
@@ -148,7 +148,6 @@
         .site-shell {
             width: min(1120px, calc(100% - 48px));
             margin: 0 auto;
-            padding-top: 86px;
         }
 
         .hero {
@@ -269,6 +268,7 @@
 
         .profile-frame {
             position: relative;
+            transform: translateY(-34px);
             height: 460px;
             overflow: hidden;
             border: 1px solid rgba(179, 210, 244, 0.18);
@@ -284,7 +284,7 @@
             height: 100%;
             display: block;
             object-fit: cover;
-            object-position: 50% 28%;
+            object-position: 50% 8%;
         }
 
         .profile-glow {
@@ -345,12 +345,10 @@
         @media (max-width: 700px) {
             .navigation {
                 width: calc(100% - 24px);
-                margin-top: 12px;
             }
 
             .site-shell {
                 width: calc(100% - 24px);
-                padding-top: 74px;
             }
 
             .hero {
@@ -380,6 +378,7 @@
                 scroll-behavior: auto;
             }
         }
+
     </style>
 </head>
 <body>

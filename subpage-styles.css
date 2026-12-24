@@ -523,18 +523,18 @@ body::after {
     width: min(1120px, calc(100% - 48px));
     max-width: 1120px;
     margin: 0 auto 40px;
-    padding: 86px 20px 40px;
+    padding: 24px 20px 40px;
     background: transparent;
     border-radius: 0;
     box-shadow: none;
 }
 
 .navigation {
-    position: fixed;
+    position: relative;
     z-index: 20;
-    top: 24px;
-    left: 50%;
-    transform: translateX(-50%);
+    top: 0;
+    left: auto;
+    transform: none;
     width: min(700px, calc(100% - 40px));
     min-height: 50px;
     margin: 24px auto 0;
@@ -695,12 +695,11 @@ body::after {
 @media (max-width: 700px) {
     .container {
         width: calc(100% - 24px);
-        padding: 74px 0 30px;
+        padding: 12px 0 30px;
     }
 
     .navigation {
         width: calc(100% - 24px);
-        margin: 12px auto 0;
     }
 
     .cv-title-row {
@@ -757,3 +756,4 @@ body::after {
         height: 140px;
     }
 }
+
